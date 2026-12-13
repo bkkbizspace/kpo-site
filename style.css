@@ -72,3 +72,12 @@ table.spec td:first-child{color:var(--muted);width:42%;padding-right:10px}
 .rel{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px}
 @media(min-width:900px){.cta.only-m{display:none}footer{padding-bottom:24px}}
 @media(max-width:640px){.filters input.num{flex:1 1 40%;width:auto}.filters select{flex:1 1 40%}.chips{flex:1 1 100%}.chip{flex:1}}
+.cats{padding:4px 0 26px}
+.cats h2{font-size:1.05rem;margin:0 0 10px}
+.catlinks{display:flex;flex-wrap:wrap;gap:8px}
+.catlinks a{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:7px 14px;text-decoration:none;color:inherit;font-size:.9rem}
+.catlinks a span{color:var(--muted);font-size:.82rem;margin-left:2px}
+.faq details{border-top:1px solid var(--line);padding:10px 0}
+.faq details:first-of-type{border-top:0}
+.faq summary{cursor:pointer;font-weight:600}
+.faq p{margin:8px 0 0;color:var(--muted)}
