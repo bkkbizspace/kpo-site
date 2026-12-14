@@ -1,6 +1,6 @@
 # bkkbizspace by Khaikeng Asset
 
-> รวมทรัพย์อสังหาริมทรัพย์ให้เช่าและขาย ค้นหาตามทำเล ประเภท และราคา (ทรัพย์ที่กำลังทำตลาด 62 รายการ อัปเดต 14/12/2026)
+> รวมทรัพย์อสังหาริมทรัพย์ให้เช่าและขาย ค้นหาตามทำเล ประเภท และราคา (ทรัพย์ที่กำลังทำตลาด 62 รายการ อัปเดต 15/12/2026)
 
 ติดต่อ: แตมมี่ Agent | โทร 092-996-2878 | LINE @806iyiql | เทพ Agent | โทร 089-897-1569 | LINE @819zpxub
 
@@ -10,21 +10,19 @@
 - [คอนโดให้เช่า](https://bkkbizspace.com/a/condo-rent.html): 15 รายการ
 - [คอนโดขาย](https://bkkbizspace.com/a/condo-sale.html): 10 รายการ
 - [ทาวน์เฮาส์ให้เช่า](https://bkkbizspace.com/a/townhouse-rent.html): 9 รายการ
+- [บ้านเดี่ยวให้เช่า กรุงเทพฯ](https://bkkbizspace.com/a/house-rent-bangkok.html): 5 รายการ
 - [บ้านเดี่ยวขาย](https://bkkbizspace.com/a/house-sale.html): 4 รายการ
 - [ออฟฟิศให้เช่า](https://bkkbizspace.com/a/office-rent.html): 4 รายการ
-- [บ้านเดี่ยวให้เช่า กรุงเทพมหานคร](https://bkkbizspace.com/a/house-rent-bangkok.html): 3 รายการ
 - [อาคารพาณิชย์ขาย](https://bkkbizspace.com/a/commercial-sale.html): 2 รายการ
-- [บ้านเดี่ยวให้เช่า กรุงเทพฯ](https://bkkbizspace.com/a/house-rent-bangkok.html): 2 รายการ
 - [ตึกแถวให้เช่า](https://bkkbizspace.com/a/shophouse-rent.html): 2 รายการ
+- [ทาวน์เฮาส์ให้เช่า กรุงเทพฯ](https://bkkbizspace.com/a/townhouse-rent-bangkok.html): 2 รายการ
 - [อาคารพาณิชย์ให้เช่า](https://bkkbizspace.com/a/commercial-rent.html): 1 รายการ
-- [คอนโดให้เช่า กรุงเทพมหานคร](https://bkkbizspace.com/a/condo-rent-bangkok.html): 1 รายการ
+- [คอนโดให้เช่า กรุงเทพฯ](https://bkkbizspace.com/a/condo-rent-bangkok.html): 1 รายการ
 - [คอนโดขาย นนทบุรี](https://bkkbizspace.com/a/condo-sale-nonthaburi.html): 1 รายการ
 - [บ้านเดี่ยวให้เช่า นนทบุรี](https://bkkbizspace.com/a/house-rent-nonthaburi.html): 1 รายการ
 - [บ้านเดี่ยวให้เช่า สมุทรปราการ](https://bkkbizspace.com/a/house-rent-samutprakan.html): 1 รายการ
 - [บ้านเดี่ยวขาย สมุทรปราการ](https://bkkbizspace.com/a/house-sale-samutprakan.html): 1 รายการ
 - [ออฟฟิศให้เช่า นนทบุรี](https://bkkbizspace.com/a/office-rent-nonthaburi.html): 1 รายการ
-- [ทาวน์เฮาส์ให้เช่า กรุงเทพมหานคร](https://bkkbizspace.com/a/townhouse-rent-bangkok.html): 1 รายการ
-- [ทาวน์เฮาส์ให้เช่า กรุงเทพฯ](https://bkkbizspace.com/a/townhouse-rent-bangkok.html): 1 รายการ
 - [ทาวน์เฮาส์ให้เช่า สมุทรปราการ](https://bkkbizspace.com/a/townhouse-rent-samutprakan.html): 1 รายการ
 - [ทาวน์เฮาส์ขาย](https://bkkbizspace.com/a/townhouse-sale.html): 1 รายการ
 - [โกดังให้เช่า](https://bkkbizspace.com/a/warehouse-rent.html): 1 รายการ
