@@ -1,6 +1,6 @@
 # bkkbizspace
 
-> รวมทรัพย์อสังหาริมทรัพย์ให้เช่าและขาย ค้นหาตามทำเล ประเภท และราคา (ทรัพย์ที่กำลังทำตลาด 89 รายการ อัปเดต 01/01/2027)
+> รวมทรัพย์อสังหาริมทรัพย์ให้เช่าและขาย ค้นหาตามทำเล ประเภท และราคา (ทรัพย์ที่กำลังทำตลาด 88 รายการ อัปเดต 01/01/2027)
 
 ติดต่อ: แตมมี่ Agent | โทร 092-996-2878 | LINE @tammyproperty8 | เทพ Agent | โทร 098-305-1569 | LINE @bkkbizspace
 
@@ -14,12 +14,12 @@
 - [บ้านเดี่ยวขาย](https://bkkbizspace.com/a/house-sale): 6 รายการ
 - [ออฟฟิศให้เช่า](https://bkkbizspace.com/a/office-rent): 5 รายการ
 - [คอนโดให้เช่า กรุงเทพฯ](https://bkkbizspace.com/a/condo-rent-bangkok): 4 รายการ
-- [อาคารพาณิชย์ขาย](https://bkkbizspace.com/a/commercial-sale): 2 รายการ
 - [บ้านเดี่ยวให้เช่า นนทบุรี](https://bkkbizspace.com/a/house-rent-nonthaburi): 2 รายการ
 - [ทาวน์เฮาส์ให้เช่า กรุงเทพฯ](https://bkkbizspace.com/a/townhouse-rent-bangkok): 2 รายการ
 - [ทาวน์เฮาส์ให้เช่า สมุทรปราการ](https://bkkbizspace.com/a/townhouse-rent-samutprakan): 2 รายการ
 - [โกดังให้เช่า](https://bkkbizspace.com/a/warehouse-rent): 2 รายการ
 - [อาคารพาณิชย์ให้เช่า](https://bkkbizspace.com/a/commercial-rent): 1 รายการ
+- [อาคารพาณิชย์ขาย](https://bkkbizspace.com/a/commercial-sale): 1 รายการ
 - [คอนโดขาย นนทบุรี](https://bkkbizspace.com/a/condo-sale-nonthaburi): 1 รายการ
 - [บ้านเดี่ยวให้เช่า สมุทรปราการ](https://bkkbizspace.com/a/house-rent-samutprakan): 1 รายการ
 - [บ้านเดี่ยวขาย สมุทรปราการ](https://bkkbizspace.com/a/house-sale-samutprakan): 1 รายการ
@@ -30,7 +30,6 @@
 
 ## ทรัพย์ทั้งหมด
 
-- [ขายโฮมออฟฟิศพร้อมผู้เช่า Corazon ประชาชื่น](https://bkkbizspace.com/p/KKS-X-0001): อาคารพาณิชย์ขาย · ขาย 5,750,000 บาท | ราคาขาย 5.75 ล้านบาท · ประชาชื่น ใกล้ศูนย์ราชการแจ้งวัฒนะ · 217 ตร.ม. · รหัส KKS-X-0001
 - [คอนโด The Privacy ท่าพระ ใกล้ MRT ท่าพระ 26 ตร.ม.](https://bkkbizspace.com/p/KKS-D-0039): คอนโดขาย/เช่า · เช่า 12,500 บาท/เดือน | สัญญาเช่า 1 ปี ราคา 12,500 บาท (ราคาขายไม่ระบุ) · ท่าพระ ใกล้ MRT ท่าพระ · 26 ตร.ม. · รหัส KKS-D-0039
 - [คอนโด The Privacy ท่าพระ 26.53 ตร.ม. ชั้น 7 ติด MRT ท่าพระ](https://bkkbizspace.com/p/KKS-D-0007): คอนโดขาย · ขาย 3,370,000 บาท | ขายราคา 3,370,000 บาท · ติด MRT ท่าพระ (The Privacy ท่าพระ) · 26.53 ตร.ม. · รหัส KKS-D-0007
 - [ให้เช่าโฮมออฟฟิศ 3 ชั้น โครงการโคราซอน ประชาชื่น](https://bkkbizspace.com/p/KKS-O-0003): ออฟฟิศให้เช่า · เช่า 27,000 บาท/เดือน | รวมค่าส่วนกลางแล้ว · โครงการโคราซอน ประชาชื่น ใกล้ศูนย์ราชการแจ้งวัฒนะ · 218 ตร.ม. · รหัส KKS-O-0003
